@@ -39,4 +39,5 @@ bash build.sh
 
 ## 当前版本
 
-`1.0.0 (100)`
+`1.0.0 (100)`[
+](https://github.com/prczly/HideHyperOS4TrafficArrows/releases/tag/stable)
