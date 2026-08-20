@@ -1,0 +1,19 @@
+# Signing key
+debug.keystore
+
+# Android SDK / dependencies
+sdk/
+
+# Build outputs
+build/
+*.apk
+*.apk.idsig
+*.dex
+*.class
+
+# Diagnostic logs
+*.zip
+
+# Temporary files
+.DS_Store
+libs/

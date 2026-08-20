@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Hide HyperOS4 Traffic Arrows</string>
-    <string name="app_description">隐藏 HyperOS4 状态栏 Wi‑Fi 与移动数据的上下行流量箭头，保留系统原生图标与样式。</string>
+    <string name="app_description">HyperOS4 流量箭头兼容性诊断版：记录 Wi‑Fi / 移动数据状态栏相关 View 与 Hook 日志。</string>
 </resources>

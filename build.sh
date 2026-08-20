@@ -26,7 +26,7 @@ KS="$PWD/debug.keystore"
 PLATFORM_ZIP="$SDKCACHE/platform-35_r02.zip"
 ANDROID_JAR="$SDKCACHE/android.jar"
 
-echo "== Hide HyperOS4 Traffic Arrows / Termux builder V6 =="
+echo "== Hide HyperOS4 Traffic Arrows / Termux builder V7 / Release 1.3.2 =="
 echo
 
 for c in javac jar d8 aapt2 apksigner curl unzip zip keytool sha256sum; do
